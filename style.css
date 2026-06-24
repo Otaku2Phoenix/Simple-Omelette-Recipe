@@ -1,0 +1,133 @@
+/* ===== STYLE GUIDE COLORS ===== */
+:root {
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+}
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY: 16px Outfit 400 Stone 600 ===== */
+body {
+  background-color: var(--stone-100);
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--stone-600);
+  line-height: 1.6;
+}
+
+/* ===== TYPOGRAPHY FROM STYLE GUIDE ===== */
+h1, h2 {
+  font-family: 'Young Serif', serif;
+  font-weight: 400;
+  color: var(--stone-900);
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: var(--brown-800);
+  font-size: 1.75rem;
+  margin: 32px 0 24px 0;
+}
+
+h3 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  color: var(--rose-800);
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+/* ===== RECIPE CARD: DESKTOP 1440px ===== */
+main {
+  display: flex;
+  justify-content: center;
+  padding: 123px 32px;
+  min-height: 100vh;
+}
+
+.recipe {
+  background: var(--white);
+  max-width: 736px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 24px;
+}
+
+img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+/* ===== PREP TIME BOX: ROSE 50 ===== */
+.prep-time {
+  background: var(--rose-50);
+  padding: 28px;
+  border-radius: 12px;
+  margin: 32px 0;
+}
+
+/* ===== LISTS ===== */
+ul, ol {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+  padding-left: 16px;
+}
+
+::marker {
+  color: var(--brown-800);
+  font-weight: 700;
+}
+
+/* ===== DIVIDER: STONE 150 ===== */
+hr {
+  border: none;
+  border-top: 1px solid var(--stone-150);
+  margin: 32px 0;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 12px 32px;
+  border-bottom: 1px solid var(--stone-150);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+td:last-child {
+  color: var(--brown-800);
+  font-weight: 700;
+}
+
+
